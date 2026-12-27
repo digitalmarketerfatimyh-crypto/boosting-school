@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/free-audit", "destination": "/index.html" },
+    { "source": "/case-studies", "destination": "/index.html" },
+    { "source": "/faq", "destination": "/index.html" },
+    { "source": "/industries", "destination": "/index.html" },
+    { "source": "/service-areas", "destination": "/index.html" }
+  ]
+}
